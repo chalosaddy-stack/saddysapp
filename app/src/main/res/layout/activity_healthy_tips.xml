@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Healthy_Tips">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HEALHTY RECIPIES"
+            android:layout_marginTop="10sp"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            android:textAlignment="center"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/image6"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Health Recipes\n1.Fruit Salads.\n-A mixture of fresh fruits like bananas,apples and mangoes.\n\n2.Vegetable Salads.\n-This is a mixture of vegetables like speanch and other kales.\n\n3.Vegetable Rice.\n-It contains rice;fried carrots,peas and onions.Mixed together and spices added.\n\n4.Banana Smothie.\n-Blended bananas with milk then add some peanut butter which is optional.\n\n5.Boiled Eggs.\n\-Boil egg with some potatoes...Then consume them together\n\n6.Grilled Chicken\n\-Season the chicken together with some garlic.Grilled then serve with some veggies."
+            android:textColor="@color/black"
+            android:padding="16dp"/>
+
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Daily_Motivation">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="DAILY MOTIVATION"
+
+        android:layout_marginTop="10sp"
+        android:textColor="@color/black"
+        android:textSize="30sp"
+        android:textAlignment="center"/>
+
+
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1.Start where you are\n-You don’t need perfect conditions. Small steps today create big results tomorrow.\n\n2. Progress over perfection\n-Done is better than perfect. Keep moving, even if it’s messy.\n\n3. Discipline beats motivation\n-Motivation fades—habits don’t. Show up anyway.\n\n4. You’ve survived 100% of your worst days\n-That’s proof you’re stronger than you think.\n\n5. Focus on what you can control\n-Your effort, your attitude, your consistency—that’s your power.\n\n6. One day or day one—you decide\n-Every moment is a chance to restart.\n\n7. Growth feels uncomfortable\n-If it’s hard, you’re probably improving.\n\n8. Don’t compare your chapter 1 to someone else’s chapter 20
+Stay in your lane and build your story.\n\n9. Rest, don’t quit\n-Pausing is okay. Giving up isn’t.\n\n10. Future you is watching\n-Make choices today that your future self will thank you for."
+        android:textColor="@color/black"
+         android:padding="16dp"/>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
